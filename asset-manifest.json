@@ -1,0 +1,27 @@
+{
+  "files": {
+    "main.css": "/arunfirstproject/static/css/main.7d4fe51a.css",
+    "main.js": "/arunfirstproject/static/js/main.ca0a457a.js",
+    "static/js/453.ed3810f9.chunk.js": "/arunfirstproject/static/js/453.ed3810f9.chunk.js",
+    "static/media/ftBgImg.jpg": "/arunfirstproject/static/media/ftBgImg.4a85133f238fe448b994.jpg",
+    "static/media/dog.jpg": "/arunfirstproject/static/media/dog.9d99e2e9ebf00299c5bc.jpg",
+    "static/media/bannerTwo.png": "/arunfirstproject/static/media/bannerTwo.c822f4cfdd437bc9fef4.png",
+    "static/media/bannerOne.png": "/arunfirstproject/static/media/bannerOne.aee5178bae63a6bc0dca.png",
+    "static/media/bannerThird.png": "/arunfirstproject/static/media/bannerThird.a2327a7307602a5dd6ef.png",
+    "static/media/thumbnail_2.png": "/arunfirstproject/static/media/thumbnail_2.b8489937a5b74731b943.png",
+    "static/media/thumbnail_1.png": "/arunfirstproject/static/media/thumbnail_1.935fff0cb374fbd586ce.png",
+    "static/media/arunnewphoto.jpg": "/arunfirstproject/static/media/arunnewphoto.4675d660655a5abc0a6b.jpg",
+    "static/media/slick.svg": "/arunfirstproject/static/media/slick.2630a3e3eab21c607e21.svg",
+    "static/media/slick.eot": "/arunfirstproject/static/media/slick.a4e97f5a2a64f0ab1323.eot",
+    "static/media/slick.ttf": "/arunfirstproject/static/media/slick.c94f7671dcc99dce43e2.ttf",
+    "static/media/slick.woff": "/arunfirstproject/static/media/slick.295183786cd8a1389865.woff",
+    "index.html": "/arunfirstproject/index.html",
+    "main.7d4fe51a.css.map": "/arunfirstproject/static/css/main.7d4fe51a.css.map",
+    "main.ca0a457a.js.map": "/arunfirstproject/static/js/main.ca0a457a.js.map",
+    "453.ed3810f9.chunk.js.map": "/arunfirstproject/static/js/453.ed3810f9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7d4fe51a.css",
+    "static/js/main.ca0a457a.js"
+  ]
+}
